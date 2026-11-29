@@ -49,6 +49,6 @@
  
  <img width="1012" height="718" alt="Screenshot 2026-11-15 203739" src="https://github.com/user-attachments/assets/75fc7ae5-8ebf-472c-8598-c7fb410370d8" />
 
- 
  ## RESULT
- <img width="1012" height="718" alt="Screenshot 2026-11-15 203739" src="https://github.com/user-attachments/assets/23f3dbbd-f7d8-40ef-ab1b-ab6bd4f0332b" />
+ Thus, the given component is created successfully using Fusion 360 software.
+ 
