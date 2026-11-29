@@ -42,7 +42,7 @@
 23.Select the required profile.
 24.Use the Extrude command to give thickness if a 3D model is required.
 25.Save the completed design.
- ## SKETCH5
+ ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
